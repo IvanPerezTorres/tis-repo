@@ -13,6 +13,7 @@ simulation/mechanisms/x86_64/
 simulation/mechanisms/arm64/
 simulation/mechanisms/*.o
 simulation/mechanisms/*.c
+simulation/mechanisms/*.cpp
 *.dll
 *.so
 simulation/cells/SaveState/

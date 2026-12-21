@@ -61,7 +61,9 @@ Paths in the scripts are written as `path/...`; replace them with your own folde
    44 further Blue Brain models from the same source that the study does not use, and the original archives
    of the L5_STPC cells in `simulation/cells/L5_STPC/`.
 2. Compile the mechanisms in `simulation/`: `cd simulation && nrnivmodl mechanisms`
-3. `pip install -r requirements.txt`
+3. `pip install -r requirements.txt`. On Windows, NEURON is not available from pip: install it with the
+   official installer (https://github.com/neuronsimulator/nrn/releases), which also provides `nrnivmodl`,
+   and install the other packages with pip. `torch` is only needed for the tuning step.
 
 All simulation and tuning scripts run from `simulation/`, which holds the hoc files they load
 (`cellChooser_myelin.hoc`, `editMorphology_myelin.hoc`, `myelinBiophysics.hoc`, `setParams.hoc`,
