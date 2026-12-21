@@ -4,7 +4,7 @@ Code for *Descriptive study of subthreshold Temporal Interference Stimulation on
 
 ## Reproduce the manuscript figures (v5)
 
-From the unzipped repository root, run these commands with Python 3.12.
+From the repository root, run these commands with Python 3.12.
 
 ```bash
 python -m pip install -r requirements-figures.txt
@@ -12,8 +12,8 @@ python figures/make_all.py
 python figures/verify_figures.py
 ```
 
-The archive includes the generated PNG and PDF files under `results/figures/`.
-Running the scripts replaces those outputs. The plotting workflow reads the bundled
+The scripts write the PNG and PDF files to `results/figures/` (not tracked in Git).
+`verify_figures.py` checks the bundled data against `SHA256SUMS`. The plotting workflow reads the bundled
 v4 data directly. It needs no spreadsheets, Word document, NEURON installation or external models.
 For a clean reproduction, leave `TIS_DATA_DIR` and `TIS_RESULTS_DIR` unset and keep
 `results/records.csv` and `results/spike_phases.npz` absent because those override the bundled records.
@@ -53,8 +53,11 @@ output files. It does not rerun simulations or validate raw voltage traces.
 Paths in the scripts are written as `path/...`; replace them with your own folders.
 
 ## Setup for simulations and tuning
-1. Add the cell models and mechanisms to `simulation/`: `simulation/cells/` (the 41 Blue Brain cells) and
+1. The cell models and mechanisms are included: `simulation/cells/` (Blue Brain cell folders) and
    `simulation/mechanisms/` (`.mod` files; `xtra.mod` holds the two-field version used for TIS).
+   The 41 cells used by the code are those listed in `cellChooser_myelin.hoc`. `simulation/cells/` also holds
+   44 further Blue Brain models from the same source that the study does not use, and the original archives
+   of the L5_STPC cells in `simulation/cells/L5_STPC/`.
 2. Compile the mechanisms in `simulation/`: `cd simulation && nrnivmodl mechanisms`
 3. `pip install -r requirements.txt`
 
@@ -129,9 +132,13 @@ of Aberra, Peterchev & Grill (2018). `simulation/Neuron_model_metrics_complete_a
 `cellChooser_myelin.hoc` modified by C. Goswami.
 
 ## Licence
-The code in this repository is released under the Apache License 2.0 (`LICENSE`). The cell models keep their own licences.
+The code in this repository is released under the Apache License 2.0 (`LICENSE`). The cell models in
+`simulation/cells/` and the Blue Brain mechanisms keep their own licences (CC BY-NC-SA 4.0; see the `LICENSE`
+file in each cell folder), and the hoc files from Aberra et al. (2018) keep their original author notices.
 
-If you use this code, please also cite:
+## Citation
+If you use this code, please cite the accompanying article (citation details will be added on publication;
+see `CITATION.cff`). Please also cite:
 - Caldas-Martinez, S., Goswami, C., Forssell, M., Cao, J., Barth, A.L., Grover, P. Cell-specific effects of temporal
   interference stimulation on cortical function. Communications Biology 7, 1076 (2024). https://doi.org/10.1038/s42003-024-06728-y
 - Aberra, A.S., Peterchev, A.V., Grill, W.M. Biophysically realistic neuron models for simulation of cortical stimulation.

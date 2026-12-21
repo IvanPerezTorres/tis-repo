@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "TIS single-neuron study: simulation and analysis code"
+abstract: "Code for the article 'Descriptive study of subthreshold Temporal Interference Stimulation on detailed neurons'."
+type: software
+authors:
+  - family-names: "Perez Torres"
+    given-names: "Ivan"
+license: Apache-2.0
+repository-code: "https://github.com/IvanPerezTorres/tis-repo"
+date-released: "2026-12-21"
