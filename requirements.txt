@@ -1,0 +1,11 @@
+neuron>=8.2
+numpy
+scipy
+pandas
+matplotlib
+plotly
+torch
+scikit-learn
+h5py
+openpyxl
+statsmodels

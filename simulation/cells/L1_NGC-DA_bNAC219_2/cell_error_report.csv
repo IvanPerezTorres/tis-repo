@@ -1,0 +1,361 @@
+cell_index,cell_name,error
+2,L1_NGC-DA_bNAC219_2,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+3,L1_NGC-DA_bNAC219_3,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+4,L1_NGC-DA_bNAC219_4,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+5,L1_NGC-DA_bNAC219_5,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+6,L23_PC_cADpyr229_1,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+7,L23_PC_cADpyr229_2,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+8,L23_PC_cADpyr229_3,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+9,L23_PC_cADpyr229_4,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+10,L23_PC_cADpyr229_5,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+11,L4_LBC_cACint209_1,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+12,L4_LBC_cACint209_2,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+13,L4_LBC_cACint209_3,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+14,L4_LBC_cACint209_4,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+15,L4_LBC_cACint209_5,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+16,L5_TTPC2_cADpyr232_1,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+17,L5_TTPC2_cADpyr232_2,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+18,L5_TTPC2_cADpyr232_3,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+19,L5_TTPC2_cADpyr232_4,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+20,L5_TTPC2_cADpyr232_5,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+21,L6_TPC_L4_cADpyr231_1,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+22,L6_TPC_L4_cADpyr231_2,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+23,L6_TPC_L4_cADpyr231_3,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+24,L6_TPC_L4_cADpyr231_4,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+25,L6_TPC_L4_cADpyr231_5,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+26,L23_ChC_cACint209_1,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+27,L23_ChC_cACint209_2,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+28,L23_ChC_cACint209_3,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+29,L23_ChC_cACint209_4,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+30,L23_ChC_cACint209_5,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+31,L23_LBC_bNAC219_1,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+32,L23_LBC_cNAC187_1,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+33,L23_LBC_cNAC187_2,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+34,L23_LBC_cNAC187_3,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+35,L23_LBC_cNAC187_4,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+36,L23_LBC_cNAC187_5,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+37,L5_TTPC1_cADpyr232_1,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+38,L5_TTPC1_cADpyr232_2,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+39,L5_TTPC1_cADpyr232_3,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+40,L5_TTPC1_cADpyr232_4,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"
+41,L5_TTPC1_cADpyr232_5,"Traceback (most recent call last):
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\untitled4.py"", line 63, in <module>
+    sim.stimulate(time_array=time_array,
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 598, in stimulate
+    return self.cell.stimulate(time_array=time_array, amp_array=amp_array, amp_array2=amp_array2, sampling_rate=sampling_rate, delay_init=delay_init, delay_final=delay_final, plot=plot, Vinit=Vinit, save_state_show=save_state_show)
+  File ""c:\users\bkf872\myapps\cell\compstudy1-3\Neuronmodel_metrics.py"", line 462, in stimulate
+    soma = list(h.allsec())[0]
+IndexError: list index out of range
+"

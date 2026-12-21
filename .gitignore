@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+results/
+simulation/x86_64/
+simulation/arm64/
+simulation/nrnmech.dll
+simulation/AllData/
+simulation/AllPlots/
+simulation/SaveState/
+
+# NEURON build outputs
+simulation/mechanisms/x86_64/
+simulation/mechanisms/arm64/
+simulation/mechanisms/*.o
+simulation/mechanisms/*.c
+*.dll
+*.so
+simulation/cells/SaveState/
