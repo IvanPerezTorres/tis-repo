@@ -12,6 +12,8 @@ Run from the folder that holds the hoc files, cells/ and the compiled mechanisms
 import os
 import random
 import numpy as np
+# np.trapz was renamed np.trapezoid in NumPy 2.0 and later removed; same rule, works on both
+_trapezoid = getattr(np, "trapezoid", None) or np.trapz
 import pandas as pd
 import matplotlib.pyplot as plt
 from scipy.signal import find_peaks, spectrogram
@@ -726,7 +728,7 @@ class NeuronSim_myelin:
                     band_rows = []
                     for lo, hi in custom_bands:
                         mask = (f >= lo) & (f < hi)
-                        band_power = float(np.trapz(mean_spectrum[mask], f[mask])) if np.any(mask) else 0.0
+                        band_power = float(_trapezoid(mean_spectrum[mask], f[mask])) if np.any(mask) else 0.0
                         band_rows.append({"band_Hz": f"{lo}-{hi}", "power_mV2": band_power})
 
                     bands_csv = os.path.join(out_dir, f"cell{self.cell_id}_spectrogram_bandpowers_custom.csv")
