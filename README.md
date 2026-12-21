@@ -4,7 +4,9 @@ Code for *Descriptive study of subthreshold Temporal Interference Stimulation on
 
 ## Reproduce the manuscript figures (v5)
 
-From the repository root, run these commands with Python 3.12.
+From the repository root, run these commands with Python 3.12. `requirements-figures.txt` pins the
+versions that reproduce the archived figures pixel for pixel; other matplotlib versions give the same
+data with slightly different rendering.
 
 ```bash
 python -m pip install -r requirements-figures.txt
@@ -64,7 +66,8 @@ Paths in the scripts are written as `path/...`; replace them with your own folde
 All simulation and tuning scripts run from `simulation/`, which holds the hoc files they load
 (`cellChooser_myelin.hoc`, `editMorphology_myelin.hoc`, `myelinBiophysics.hoc`, `setParams.hoc`,
 `setPointers.hoc`, `interpCoordinates.hoc`); the tuning scripts need `PYTHONPATH=.` to find the
-cell model.
+cell model. The study uses myelinated axons only (`--myelin true`, the default); the unmyelinated
+variant (`cellChooser_non.hoc`, `editMorphology_non.hoc`, `calcVe.hoc`) is not included.
 
 Cells are numbered 1-41 in the order of `cellChooser_myelin.hoc`; the study uses all except 31. Cell 23 is
 simulated but excluded from the analysis (threshold about ten times that of the other cells of its type).

@@ -1,0 +1,4 @@
+# Keep archived data byte-identical on every platform (checked by SHA256SUMS)
+data/** -text
+SHA256SUMS -text
+*.npz binary
