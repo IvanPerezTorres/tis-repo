@@ -21,7 +21,8 @@ KEYS = ("n_total", "freq_exc", "freq_inh", "weight_exc", "weight_inh")
 
 def main(root):
     rows = []
-    for path in sorted(Path(root).rglob("best_bioscore_metadata.json")):
+    root = Path(root)
+    for path in sorted(root.rglob("best_bioscore_metadata.json")):
         cell = re.search(r"Cell_(\d+)", str(path))
         target = re.search(r"Target_(\d+(?:\.\d+)?)Hz", str(path))
         if not (cell and target):
@@ -30,14 +31,15 @@ def main(root):
         p = data["best_parameters"]
         rows.append({"cell_id": int(cell.group(1)), "target_hz": float(target.group(1)),
                      **{k: float(p[k]) for k in KEYS}, "seed": int(data.get("simulation_seed", 123)),
-                     "bio_score": data.get("best_score")})
+                     "bio_score": data.get("best_score"),
+                     "source": path.relative_to(root).as_posix()})
     df = pd.DataFrame(rows).sort_values(["cell_id", "target_hz"])
     dup = df.duplicated(["cell_id", "target_hz"], keep=False)
     if dup.any():
         print("WARNING: several parameter sets for:\n", df[dup][["cell_id", "target_hz"]].drop_duplicates())
     df = df[df.cell_id.isin(config.STUDY_CELL_IDS) & df.target_hz.isin(config.TARGET_RATES_HZ)]
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
-    df.to_csv(config.SYNAPTIC_PARAMS_CSV, index=False)
+    df.to_csv(config.SYNAPTIC_PARAMS_CSV, index=False, lineterminator="\n")
     print(f"{len(df)} parameter sets -> {config.SYNAPTIC_PARAMS_CSV} (expected {len(config.STUDY_CELL_IDS) * 3})")
 
 
